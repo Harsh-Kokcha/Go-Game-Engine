@@ -1,6 +1,6 @@
 # Mini Go - AI Agent Assignment
 
-A simplified variant of the board game Go, implemented in Python, where two AI agents compete on a 19×19 board. The project includes a full game engine, a pygame-based GUI, and two pluggable agent implementations — a Monte Carlo simulation agent and a random baseline agent.
+A simplified variant of the board game Go, implemented in Python, where two AI agents compete on a 19×19 board. The project includes a full game engine, a pygame-based GUI, and two pluggable agent implementations - a Monte Carlo simulation agent and a random baseline agent.
 
 ---
 
@@ -87,7 +87,7 @@ The core backend manages all game state:
 
 Built with **pygame** on an 820×820 pixel canvas:
 - Draws stones (black/white circles) and legal action hints (blue dots) in real time.
-- Supports human vs. agent play — click a blue dot to place your stone.
+- Supports human vs. agent play - click a blue dot to place your stone.
 - Saves board screenshots to `game/images/` at match end.
 
 ---
