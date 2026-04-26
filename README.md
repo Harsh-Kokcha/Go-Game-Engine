@@ -51,7 +51,7 @@ This simplified version of Go shares core concepts (stones, groups, liberties) w
 
 ## Agents
 
-### Agent1 — Monte Carlo Simulation (`group1.py`)
+### Agent1 - Monte Carlo Simulation (`group1.py`)
 Plays as **BLACK**. Uses a time-limited Monte Carlo rollout strategy:
 - For each available legal action, simulates random playouts from that state.
 - Tracks win rates per action over as many rollouts as possible within the time limit.
@@ -62,7 +62,7 @@ Plays as **BLACK**. Uses a time-limited Monte Carlo rollout strategy:
 | `rollout_limit` | 1000 | Max rollouts per move |
 | `time_limit` | 20.0s | Time budget per move |
 
-### Agent2 — Random Baseline (`group2.py`)
+### Agent2 - Random Baseline (`group2.py`)
 Plays as **WHITE**. Selects a uniformly random legal action each turn. Serves as the baseline opponent.
 
 ---
